@@ -1,86 +1,130 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kyn.dev</title>
-<link rel="stylesheet" href="css/style.css">
-<link rel="icon" href="favicon.png" type="image/png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kyn.dev</title>
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+  <header class="navbar">
+    <h1 class="logo">Kyn<span>.dev</span></h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#precios">Precios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
 
-<header>
-  <h1 class="logo">Kyn.dev</h1>
-  <nav>
-    <ul>
-      <li><a href="#inicio">Inicio</a></li>
-      <li><a href="#proyectos">Proyectos</a></li>
-      <li><a href="#contacto">Contacto</a></li>
-    </ul>
-  </nav>
-</header>
-
-<section id="inicio" class="hero">
-  <div class="hero-content">
-    <img src="images/profile.png" alt="Foto de Kyn" class="profile-pic">
-    <h2>Hola, soy <span>Kyn</span></h2>
-    <p>Desarrollador web y diseñador de pixel art con pasión por la aviación.</p>
-    <a href="#proyectos" class="btn">Ver mis proyectos</a>
-    <a href="https://github.com/KynMc1" class="btn"><img src="images/icons/github.png" alt="Github Logo"> GitHub</a>
-  </div>
-  <div class="hero-bg">
-    <div class="particle"></div>
-    <div class="particle particle2"></div>
-    <div class="particle particle3"></div>
-  </div>
-</section>
-
-<section id="proyectos" class="projects">
-  <h2>Proyectos</h2>
-  <div class="project-grid">
-    <div class="project-card">
-      <h3>Página Testimonios</h3>
-      <p>Plataforma elegante para subir y ver testimonios de usuarios.</p>
+    <div class="lang-toggle">
+      <input type="checkbox" id="lang-switch">
+      <label for="lang-switch">
+        <span class="flag es">ES</span>
+        <span class="flag en">EN</span>
+      </label>
     </div>
-    <div class="project-card">
-      <h3>GanoBot WhatsApp</h3>
-      <p>Bot de Whatsapp con inteligencia artificil integrada, perfecto para empresas grandes.</p>
-    </div>
-    <div class="project-card">
-      <h3>SpeedCraft Network</h3>
-      <p>Servidor de Minecraft con interfaz web profesional y animaciones suaves.</p>
-    </div>
-  </div>
-</section>
+  </header>
 
-<section id="pixelart" class="pixelart-gallery">
-  <h2>Pixel Art</h2>
-  <div class="gallery-grid">
-    <div class="pixel-art-card">🎨 Pixel Art 1</div>
-    <div class="pixel-art-card">🎨 Pixel Art 2</div>
-    <div class="pixel-art-card">🎨 Pixel Art 3</div>
-  </div>
-</section>
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <img src="images/profile.png" alt="Foto de Kyn" class="profile-pic">
+      <h2>Hola, soy <span>Kyn</span></h2>
+      <p>Desarrollo bots automáticos, páginas web modernas y experiencias digitales únicas.</p>
 
-<section id="trayectoria" class="timeline">
-  <h2>Trayectoria</h2>
-  <ul>
-    <li><span class="year">2023</span><p>Inicio en desarrollo web y pixel art.</p></li>
-    <li><span class="year">2024</span><p>Creación de SpeedCraft y Bot WhatsApp.</p></li>
-    <li><span class="year">2025</span><p>Especialización en diseño pixel art y animaciones web.</p></li>
-  </ul>
-</section>
+      <div class="hero-buttons">
+        <a href="#proyectos" class="btn primary">Ver proyectos</a>
+        <a href="https://github.com/KynMc1" target="_blank" class="btn github-btn">
+          <alt="GitHub">
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyectos" class="projects">
+    <h2>Proyectos Destacados</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>GanoBot WhatsApp</h3>
+        <p>Bot empresarial con inteligencia artificial integrada, ideal para atención automatizada.</p>
+      </div>
+      <div class="project-card">
+        <h3>SpeedCraft Network</h3>
+        <p>Servidor de Minecraft con interfaz web profesional, panel de control y estadísticas dinámicas.</p>
+      </div>
+      <div class="project-card">
+        <h3>Página Testimonios</h3>
+        <p>Sistema web para gestionar y mostrar testimonios de clientes con panel administración incluido.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="precios" class="pricing">
+    <h2>Precios y Servicios</h2>
+    <p>Los precios establecidos son precios base, se definen a la hora de ordenar la compra.</p>
+    <div class="price-grid">
+      <div class="price-card">
+        <h3>Bot Whatsapp Básico</h3>
+        <p class="price">$15 USD</p>
+        <ul>
+          <li>Respuestas automáticas</li>
+          <li>Funcionamiento con comandos</li>
+        </ul>
+      </div>
+    
+      <div class="price-card">
+        <h3>Bot Whatsapp Deluxe</h3>
+        <p class="price">$30 USD</p>
+        <ul>
+          <li>Funcionamiento con Inteligencia Artificial</li>
+          <li>Panel web de administración</li>
+          <li>Soporte Prioritario</li>
+        </ul>
+      </div>
+
+      <div class="price-card">
+        <h3>Bot Discord</h3>
+        <p class="price">$20 USD</p>
+        <ul>
+          <li>Moderación y comandos</li>
+          <li>Eventos personalizados</li>
+          <li>Panel web opcional</li>
+        </ul>
+      </div>
+      <div class="price-card">
+        <h3>Página Web</h3>
+        <p class="price">Desde $40 USD</p>
+        <ul>
+          <li>Diseño profesional</li>
+          <li>Responsive y animaciones</li>
+          <li>Hosting y dominio opcional</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
 <section id="contacto" class="contact">
   <h2>Contacto</h2>
-  <form>
-    <input type="text" placeholder="Tu nombre" required>
-    <input type="email" placeholder="Tu email" required>
-    <textarea placeholder="Mensaje..." required></textarea>
-    <button type="submit">Enviar</button>
-  </form>
+  <p>¿Quieres trabajar conmigo? Contáctame directamente por WhatsApp:</p>
+  <a href="https://wa.me/56941445799?text=%C2%A1Hola!%20Me%20gustar%C3%ADa%20ponerme%20en%20contacto%20contigo%20para%20hablar%20sobre%20un%20proyecto." 
+     target="_blank" 
+     class="btn primary"
+     style="margin-top: 15px; display: inline-block;">
+    Enviar mensaje por WhatsApp
+  </a>
 </section>
 
-<script src="js/script.js"></script>
+
+
+  <footer>
+    <p>© 2025 Kyn.dev — Creado con pasión y código limpio ✨</p>
+  </footer>
+
+  <script src="js/script.js"></script>
 </body>
 </html>
